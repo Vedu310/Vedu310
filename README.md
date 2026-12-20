@@ -1,8 +1,37 @@
 ## Hi there 👋
 
 # 💫 About Me:
-# Hi, I'm Vedant Lambade 👋<br>🎓 Electronics and Communication Engineering Student<br>💻 Passionate about Software Development  and Programming<br>🌱 Currently learning Java, Data Structures, and Core Computer Science Fundamentals<br>🔧 Skilled in C Programming, Java, Basic Python, and Frontend Skills<br>🚀 Interested in Software Development and Data Science.<br>## Technical Skills<br>Programming Languages: C, Java, Python (Basics)<br>* Core CS Fundamentals: Data Structures, OOPs, DBMS, Operating Systems, Computer Networks<br>* Embedded Systems: Arduino,LPC2148, PIC Microcontrollers<br>* Tools: Proteus, Arduino IDE, VS Code,Leetcode,Codechef<br><br>## Projects<br><br>* Trash to Treasure – Online Waste Management Platform<br>* Embedded System Projects and IoT-based Applications<br>* Fire Detection Robot Car<br><br>## Achievements<br><br>🏆 Secured Top-20 Rank in National-Level Hackathons<br>🏆 Won multiple National Level Project Competitions<br><br>📫 Reach me: [vedantlambade@gmail.com](mailto:vedantlambade@gmail.com)<br>
+# Hi there, I'm Vedant Lambade👋<br>💻 Passionate about Software Development  and Programming<br>🌱<br>
 
+Aspiring Cloud & DevOps Engineer | AWS Cloud Architecture & Automation
+
+I am currently pursuing professional training in AWS Cloud Architecture and DevOps, building a strong foundation in cloud infrastructure management, deployment automation, containerization, and system monitoring. Passionate about continuous learning and building scalable, secure, and reliable cloud solutions.
+
+🛠️ Tech Stack & Tools :
+
+- Cloud & Infrastructure
+- Containers & Orchestration
+- OS, Scripting & CI/CD
+
+📚 Core Focus Areas & Fundamentals :
+
+• Cloud Architecture: Designing and managing core AWS services (EC2, S3, VPC, IAM).
+• Infrastructure as Code (IaC): Automating cloud provisioning and configuration management using Terraform and Ansible.
+• Containerization & Orchestration: Building, shipping, and managing containerized applications with Docker and Kubernetes.
+• CI/CD Pipelines: Streamlining code integration, testing, and automated deployments.
+• Computer Science Fundamentals: Solid grounding in Operating Systems, Linux Administration, Networking, and DBMS.
+
+🌱 Current Goals
+
+• 🔭 Working on hands-on lab projects involving multi-tier AWS deployments and automated CI/CD workflows.
+• 🎯 Seeking opportunities to gain real-world experience in cloud infrastructure, automation, and DevOps practices.
+
+
+#Achievements<br><br>🏆 Secured Top-20 Rank in National-Level Hackathons<br>🏆 Won multiple National Level Project Competitions<br><br>
+
+📫 Connect With Me:-
+
+[vedantlambade@gmail.com](mailto:vedantlambade@gmail.com)<br>
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/vedujain_03) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/vedant-lambade-430810290) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vedantlambade@gmail.com) 
